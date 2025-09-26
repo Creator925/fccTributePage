@@ -1,0 +1,72 @@
+/*定位h1元素并将其居中*/
+h1 {
+	text-align: center;
+}
+
+/*创建container类*/
+.container {
+	background-color: rgb(255, 255, 255);
+	padding: 10px 0;
+}
+
+/*创建定位marker类（.marker)新规则，并将背景颜色设置为红色,高度设置为25px,宽度设置为200px*/
+.marker {
+	height: 25px;
+	width: 200px;
+	/*将笔在页面上居中可以用margin： auto*/
+	/*为了区分3个div元素，将margin属性设置为10px auto*/
+	margin: 10px auto;
+}
+
+/*创建定位cap类新规则*/
+.cap{
+	width: 60px;
+	height: 25px;
+}
+
+/*创建定位sleeve类新规则*/
+.sleeve{
+	width: 110px;
+	height: 25px;
+	background-color: rgba(255, 255, 255, 0.5);
+	/*border-left-width: 10px;
+	border-left-style: solid;
+	border-left-color: black;
+可用此表示border-left(width style color)*/
+	border-left: 10px double rgba(0, 0, 0, 0.75);
+}
+
+/*创建一个新的规则，以目标cap和sleeve类，并将display设置为inline-block*/
+.cap, .sleeve{
+	display: inline-block;
+}
+
+/*创建定位one类新规则*/
+.red {
+	background: linear-gradient(rgb(122, 74, 14), rgb(245, 62, 113), rgb(162, 27, 27));/*rgb(red, green, blue)*/
+	box-shadow: 0 0 20px 0 rgba(83, 14, 14, 0.8); /*语法：box-shadow: offsetX(正右负左) offsetY(正下负上) Color;*/
+}
+
+/*创建定位two类新规则*/
+.green {
+	background: /*#00FF00*/linear-gradient(#55680D, #71F53E, #116C31);/* <--hex color 十六进制色码
+	0(0% color), 1, 2, 3, 4, 5, 6, 7, 8 , 9, A, B, C, D, E, F(100% color)
+	*/
+   box-shadow: 0 0 20px 0 #3B7E20CC; /*box-shadow: offsetX offsetY blurRadius color;*/
+}
+
+/*创建定位three类新规则*/
+.blue {
+	background: linear-gradient(hsl(186, 76%, 16%), hsl(223, 90%, 60%), hsl(240, 56%, 42%));
+	box-shadow: 0 0 20px 0 hsla(223, 59%, 31%, 0.8); /*box-shadow: offsetX offsetY blurRadius spreadRadius color;*/
+}
+
+/*附
+1.表示颜色的方法
+(1)暴力拼写 
+(2)rgb(red, green, blue) 
+(3)使用十六进制色码 (hex-color)
+(4)hsl函数(hue[0~360]， saturation[0~100%]， lightness[0~100%]);
+2.linear-gradient(gradientdirection, color1, color2……, color-stops);颜色渐变函数
+3.opacity:调节不透明度(0.0~1.0)
+*/
